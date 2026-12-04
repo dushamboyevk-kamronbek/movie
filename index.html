@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="output.css">
+  <title>Movies</title>
+</head>
+
+<body class="bg-gray-100 min-h-screen">
+
+  <!-- Header -->
+  <header class="bg-blue-500">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="py-5 flex items-center justify-between">
+        <h1 class="text-4xl text-white font-medium">Movies</h1>
+
+        <p class="text-white text-lg">
+          Movies count: <span class="result">0</span>
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4">
+
+    <!-- Search -->
+    <section class="py-10">
+      <div class="flex flex-col sm:flex-row gap-4 max-w-2xl">
+
+        <select
+          class="genre w-full border border-gray-300 rounded-2xl px-4 py-3 outline-none bg-white">
+          <option value="All">All genres</option>
+        </select>
+
+        <button
+          class="search bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-2xl">
+          Search
+        </button>
+
+      </div>
+    </section>
+
+    <!-- Saved movies -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold mb-5">My Bookmarks</h2>
+
+      <div class="saved-list flex flex-col gap-3"></div>
+    </section>
+
+    <!-- Movies -->
+    <section class="pb-12">
+      <h2 class="text-2xl font-bold mb-6">All Movies</h2>
+
+      <div class="list grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+      </div>
+
+      <p class="empty hidden text-center text-gray-500 text-xl py-10">
+        No movies found!
+      </p>
+    </section>
+
+  </main>
+
+  <script src="js/movies.js"></script>
+  <script src="js/index.js"></script>
+
+</body>
+</html>
